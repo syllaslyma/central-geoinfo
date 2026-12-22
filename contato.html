@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#13293d">
+  <meta name="description" content="Entre em contato com a Central Geoinfo para propor parcerias, solicitar serviços ou conversar sobre projetos de pesquisa.">
+  <title>Contato | Central Geoinfo</title>
+  <link rel="icon" href="assets/emblema.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/config.js" defer></script>
+  <script src="assets/site.js" defer></script>
+  <script src="assets/contato.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html" aria-label="Central Geoinfo, início">
+        <img src="assets/marca.webp" width="900" height="300" alt="Central Geoinfo">
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span data-menu-label>Menu</span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <a href="index.html#sobre">Sobre</a>
+        <a href="index.html#atuacao">Atuação</a>
+        <a href="index.html#projetos">Projetos</a>
+        <a href="index.html#ciencia-aberta">Ciência aberta</a>
+        <a href="equipe.html">Equipe</a>
+        <a class="nav-cta" href="contato.html" aria-current="page">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <div class="inner-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Localização no site">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Contato</span>
+        </nav>
+        <h1>Contato</h1>
+        <p>Converse com a equipe sobre pesquisa, parcerias, serviços geoespaciais ou oficinas.</p>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="mensagem-titulo">
+      <div class="wrap contact-page-grid">
+        <div class="message-panel">
+          <h2 id="mensagem-titulo">Envie uma mensagem</h2>
+          <p class="form-notice" data-form-notice>O formulário será aberto quando o canal de envio estiver configurado.</p>
+          <noscript><p class="form-notice">Ative o JavaScript no navegador para usar o formulário.</p></noscript>
+          <form class="message-form" method="post" data-contact-form>
+            <fieldset data-form-fields disabled>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="nome">Nome</label>
+                  <input id="nome" name="name" type="text" autocomplete="name" required maxlength="120">
+                </div>
+                <div class="form-field">
+                  <label for="email">E-mail</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="assunto">Assunto</label>
+                <select id="assunto" name="subject" required>
+                  <option value="" selected disabled>Selecione um assunto</option>
+                  <option>Pesquisa e colaboração</option>
+                  <option>Serviços geoespaciais</option>
+                  <option>Oficinas e formação</option>
+                  <option>Outro assunto</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="message" rows="6" maxlength="3500" required aria-describedby="aviso-dados"></textarea>
+                <p id="aviso-dados" class="field-note">Usaremos seu nome, e-mail e mensagem para responder ao contato. O envio é processado pelo Formspree.</p>
+              </div>
+              <button class="button button-dark" type="submit">Enviar mensagem</button>
+            </fieldset>
+            <p class="form-status" data-form-status role="status" aria-live="polite" aria-atomic="true"></p>
+          </form>
+        </div>
+
+        <aside class="contact-sidebar" aria-label="Detalhes do contato">
+          <div class="contact-sidebar-block">
+            <h2>O que incluir na mensagem</h2>
+            <p>Se for uma proposta de estudo ou serviço, informe o objetivo, a área de interesse e o prazo. Se já tiver mapas ou bases de dados, descreva o material disponível.</p>
+          </div>
+          <div class="contact-sidebar-block">
+            <h2>Canais oficiais</h2>
+            <p class="contact-pending" data-contact-pending>Os links serão divulgados aqui quando estiverem disponíveis.</p>
+            <div class="contact-links">
+              <a class="button button-light" data-channel="email" hidden>Enviar e-mail direto</a>
+              <a class="button button-light" data-channel="instagram" hidden>Instagram</a>
+              <a class="button button-light" data-channel="github" hidden>GitHub</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a href="index.html" class="footer-brand">Central Geoinfo</a>
+        <p>Laboratório de Geoinformação e Geoinformática</p>
+      </div>
+      <p class="footer-location">Pernambuco, Brasil</p>
+    </div>
+  </footer>
+</body>
+</html>
